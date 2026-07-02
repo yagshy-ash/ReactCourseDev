@@ -2,10 +2,12 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 
 import { useContext } from 'react';
+// context leri ulanmak ucin cagyryarys 
 import { ThemeContext } from '../../context/ThemeContext';
 import { CartContext } from '../../context/CartContext';
 
 function Navbar() {
+  // context daki value lari ulanyarys
   const { theme, toggleTheme } = useContext(ThemeContext);
   const { cart } = useContext(CartContext);
 
